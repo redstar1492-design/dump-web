@@ -1,0 +1,1 @@
+window.DUMP_CLOUD={"enabled":true,"url":"https://kmejhichhuibkegorhpk.supabase.co","publishableKey":"sb_publishable_Tj9hx5iVNLyzK85EvLsswg_9fO5P71y","googleEnabled":true,"emailEnabled":false,"apiSlug":"dump-api-next"};

@@ -1,0 +1,11 @@
+.cal-day{height:58px;flex-direction:column;gap:1px;justify-content:flex-start;padding-top:2px}
+.cal-day .cal-people{display:flex;align-items:center;justify-content:center;height:20px;min-height:20px;width:100%;font-style:normal;line-height:0}
+.cal-day .cal-people .avatar{border-width:1px;box-shadow:0 1px 3px #183b5a12}
+.cal-day .cal-people .avatar+.avatar{margin-left:-5px}
+.cal-day.has-people:after{display:none}
+.cal-day .cal-number{flex-shrink:0}
+.cal-day.selected .cal-people{animation:join-pop .42s var(--ease)}
+.chat-mic-prepare{display:flex;align-items:center;justify-content:center;margin:0 auto 15px;padding:10px 17px;background:#e9f3ff;color:#1267c5;border-radius:12px;font-size:13px;font-weight:600;min-height:40px}
+.chat-mic-prepare:disabled{opacity:.6}
+.chat-record-button:disabled{background:#b9cee7;box-shadow:none;opacity:.8}
+.chat-voice-compose .chat-record-status{line-height:1.65;max-width:280px;min-height:38px;margin:0 auto 12px;display:block;color:#65788d;font-size:12px}

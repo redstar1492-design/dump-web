@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8"><meta name="color-scheme" content="only light">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#f2f7fb">
+  <meta name="description" content="사진을 모으고 대화와 약속을 함께 나누는 덤프. 여덟 가지 사용 장면을 만나보세요.">
+  <title>dump — 사진과 대화가 함께 쌓이는 커플 다이어리</title>
+  <link rel="stylesheet" href="explore.css">
+  <link rel="stylesheet" href="explore-hero.css">
+</head>
+<body id="top" data-demo-motion="on">
+  <a class="skip-link" href="#story">본문으로 바로가기</a>
+  <header class="masthead">
+    <a class="wordmark" href="#top" aria-label="dump 소개 처음부터">dump</a>
+    <nav aria-label="소개 메뉴">
+      <a href="#story">기능 알아보기</a><a href="#store">한눈에 보기</a>
+    </nav>
+    <a class="nav-try" href="index.html?login=1">시작하기</a>
+  </header>
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <h1 id="hero-title">우리 사진과 대화<br>둘만 보는 덤프</h1>
+        <p class="hero-description">사진을 올리고, 댓글을 남기고,<br>다음 만날 날짜도 정해요.</p>
+        <div class="entry-choices"><a class="hero-start" href="index.html?login=1">시작하기 <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a><a class="hero-sample" href="index.html?demo=1&tab=feed">100일 먼저 보기 <span aria-hidden="true">→</span></a></div>
+      </div>
+      <div class="hero-image photo" data-photo="mirror" role="img" aria-label="거울 앞에서 함께 사진을 찍는 두 사람">
+      </div>
+      <a class="hero-scroll" href="#prologue"><span>덤프 살펴보기</span>↓</a>
+    </section>
+    <section class="prologue page-width" id="prologue">
+      <div><h2>찍은 사진은 모으고,<br><span>다음 약속도 여기 적어요.</span></h2><p id="long-description">우연히 찍힌 뒷모습, 집에 가는 길의 대화, 다음에 함께 하자는 작은 약속. 흩어지기 쉬운 둘의 일상을 한곳에 모아보세요.</p></div>
+    </section>
+    <div class="story-heading page-width" id="story">
+      <h2>덤프에서<br>이렇게 함께해요.</h2>
+      <p>사진, 일정, 톡을 어떻게 쓰는지<br>아래 장면에서 눌러보세요.</p>
+    </div>
+    <div id="chapters" class="chapters"></div>
+    <section class="screen-section" id="store">
+      <div class="page-width section-heading">
+        <div><h2>필요한 기능을<br>한눈에.</h2></div>
+        <p>궁금한 기능을 누르면<br>위의 사용 예시로 이동해요.</p>
+      </div>
+      <div id="store-posters" class="store-posters page-width"></div>
+      <div class="page-width section-foot"><span>사진 · 대화 · 약속</span><a href="#top">덤프 시작하기 <span>↗</span></a></div>
+    </section>
+    <section class="faq-section page-width">
+      <div><h2>조금 더<br>궁금한 이야기.</h2></div>
+      <div id="faq-list" class="faq-list"></div>
+    </section>
+    <section class="closing">
+      <div class="closing-image photo" data-photo="nightWalk" aria-hidden="true"></div>
+      <div class="closing-copy"><h2>어떻게<br>시작해 볼까요?</h2><p>준영과 아정의 기록을 먼저 둘러보거나,<br>빈 덤프에 우리 이야기를 시작하세요.</p><div class="closing-actions"><a class="pill dark" href="index.html?login=1">시작하기 <span aria-hidden="true">→</span></a><a class="pill sample-choice" href="index.html?demo=1&tab=feed">100일 먼저 보기 <span aria-hidden="true">→</span></a></div></div>
+    </section>
+  </main>
+  <footer class="footer page-width"><div class="footer-brand"><a class="wordmark" href="#top">dump</a><p>사진과 대화, 다음 약속까지.</p></div><div class="prototype-boundary"><b>dump</b><p>소개에는 가상의 인물과 예시 기록을 사용했습니다. 체험 기록은 새 계정에 저장되지 않습니다.</p><p><a href="legal.html?doc=terms">이용약관</a> · <a href="legal.html?doc=privacy">개인정보처리방침</a> · <a href="mailto:redstar1492@gmail.com">문의하기</a></p></div><a href="#top" class="back-top" aria-label="맨 위로">↑</a></footer>
+  <dialog id="preview-dialog" class="preview-dialog"><button type="button" class="dialog-close" aria-label="미리보기 닫기">×</button><div id="preview-content"></div></dialog>
+  <div class="toast" id="explore-toast" role="status"></div>
+  <script src="assets-map.js"></script>
+  <script src="introduction-content.js"></script>
+  <script src="sample-media.js"></script>
+  <script src="audio.js"></script>
+  <script src="explore.js"></script>
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a66c58d69b6b2c06',t:'MTc5NjczODk1Nw=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a66c58d69b6b2c06',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
